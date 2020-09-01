@@ -1,0 +1,1 @@
+Welcome to the GraphQL Aliens API. This is a very simple graphql API that I created for fun. You can download the project and run it.
